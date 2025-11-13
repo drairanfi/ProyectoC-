@@ -161,4 +161,4 @@ dotnet run
 
 ✅ Conclusión
 
-El proyecto BadCalc_VeryBad ha sido transformado en un código seguro y de alta calidad, cumpliendo con los objetivos de la auditoría de seguridad y refactorización.
+El proyecto BadCalc_VeryBad ha sido transformado en un código seguro y de alta calidad, cumpliendo con los objetivos de la auditoría de seguridad y refactorización.t
