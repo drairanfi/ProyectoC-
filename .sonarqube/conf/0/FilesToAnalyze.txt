@@ -1,0 +1,3 @@
+﻿/Users/ESTUDIO/Documents/UNIVERSIDAD/METRICAS/Parcial/LaMalaCalculadora/Program.cs
+/Users/ESTUDIO/Documents/UNIVERSIDAD/METRICAS/Parcial/LaMalaCalculadora/AUTO_PROMPT.txt
+/Users/ESTUDIO/Documents/UNIVERSIDAD/METRICAS/Parcial/LaMalaCalculadora/README.md

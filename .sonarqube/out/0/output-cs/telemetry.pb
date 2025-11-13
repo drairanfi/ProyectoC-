@@ -1,0 +1,1 @@
+tR^/Users/ESTUDIO/Documents/UNIVERSIDAD/METRICAS/Parcial/LaMalaCalculadora/BadCalc_VeryBad.csproj¢net7.0òCSharp11
