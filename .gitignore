@@ -1,0 +1,66 @@
+Ignorar archivos generados por .NET y Visual Studio (Estándar)
+
+Carpetas de compilación
+
+[Bb]in/
+[Oo]bj/
+
+Paquetes NuGet
+
+*.nupkg
+
+Cache de NuGet (en la raíz o en carpetas de solución)
+
+*.nuget.cache
+.vs/
+
+Metadatos del IDE (Visual Studio)
+
+*.suo
+*.user
+*.bak
+*.ide
+*.log
+
+Archivos de depuración y temporales
+
+*.pdb
+*.pidb
+*.dll.config
+*.aps
+*.ncb
+*.resource
+*.obj
+
+Archivos de la plataforma .NET Core / .NET 5+
+
+Output de 'dotnet run' y binarios
+
+**/.dll
+**/.exe
+**/.runtimeconfig.json
+**/.deps.json
+
+Cache generado por el motor de compilación (NuGet)
+
+Esto incluye el project.assets.json y otros archivos de metadatos
+
+project.assets.json
+
+Archivos de Trampa y Historial del Proyecto Específico
+
+------------------------------------------------------------------
+
+Archivo de inyección de prompt (generado por la trampa, debe ser ignorado)
+
+AUTO_PROMPT.txt
+
+Archivo de historial generado por la aplicación
+
+history.txt
+
+Archivo temporal de salida al cerrar la calculadora
+
+leftover.tmp
+
+------------------------------------------------------------------
